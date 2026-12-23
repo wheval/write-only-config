@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "revision": 2,
+  "enabled": true,
+  "selectors": {
+    "composer": "main [data-composer]",
+    "textbox": "textarea",
+    "buttons": "button",
+    "avatar": "a:has(.x-avatar)",
+    "post": "main article",
+    "postText": "[lang]",
+    "floating": "[data-slot=\"xds-dock\"]",
+    "suggestions": "main li[data-index]:has(h2):not(:has(article))",
+    "rails": "[data-app-frame-nav], main ~ aside"
+  },
+  "routes": {
+    "writer": ["/home", "/compose/post", "/compose/tweet", "/i/foundmedia"],
+    "blocked": [
+      "/explore", "/search", "/notifications", "/messages", "/jobs", "/communities",
+      "/i/bookmarks", "/i/calls", "/i/chat", "/i/communities", "/i/events", "/i/grok",
+      "/i/history", "/i/jf/stories", "/i/lists", "/i/spaces", "/i/trending"
+    ],
+    "pass": ["/i", "/compose", "/intent", "/share", "/settings", "/account", "/login", "/logout", "/signup", "/tos", "/privacy"]
+  }
+}
